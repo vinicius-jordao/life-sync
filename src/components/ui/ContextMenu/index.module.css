@@ -1,0 +1,54 @@
+.menu {
+  position: fixed;
+  z-index: 80;
+  min-width: 12rem;
+  max-width: 20rem;
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.4rem;
+  border-radius: 0.72rem;
+  border: 1px solid var(--dark-15);
+  background: var(--white-100);
+  color: var(--dark-95);
+}
+
+.menu:focus-visible {
+  outline: none;
+}
+
+.option {
+  width: 100%;
+  border: none;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--dark-95);
+  text-align: left;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  padding: 0.5rem 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  cursor: pointer;
+}
+
+.option:hover:not(:disabled),
+.optionActive {
+  background: var(--dark-10);
+}
+
+.option:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.optionLabel {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.optionDestructive {
+  color: var(--red-100);
+}

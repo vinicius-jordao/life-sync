@@ -1,0 +1,276 @@
+.page {
+  width: min(100%, var(--app-page-max-width));
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  animation: fadeIn 220ms ease-out;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 2rem;
+  }
+}
+
+.title {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark-95);
+}
+
+.tabsWrap {
+  display: flex;
+  align-items: center;
+}
+
+.tabs {
+  width: 100%;
+  max-width: 36rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--dark-95);
+}
+
+.sectionTitleRow {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--dark-95);
+}
+
+.card,
+.cardList {
+  border: 1px solid var(--dark-15);
+  border-radius: 0.75rem;
+  background: var(--white-100);
+}
+
+.card {
+  padding: 1rem;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.rowBetween {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .formGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  color: var(--dark-60);
+}
+
+.input {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid var(--dark-20);
+  background: var(--white-100);
+  color: var(--dark-95);
+  font-size: 0.875rem;
+  padding: 0.55rem 0.7rem;
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--primary-25);
+  outline-offset: 1px;
+}
+
+.actionsRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.syncMeta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--dark-60);
+}
+
+@media (min-width: 768px) {
+  .syncMeta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.infoText {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--green-100);
+}
+
+.errorText {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--red-100);
+}
+
+.textStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.label {
+  margin: 0;
+  font-weight: 500;
+  color: var(--dark-95);
+}
+
+.description {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--dark-60);
+}
+
+.themeGrid {
+  gap: 0.5rem;
+}
+
+.buttonStart {
+  justify-content: flex-start;
+  gap: 0.5rem;
+}
+
+.vaultDangerBox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  padding: 0.85rem;
+  border: 1px solid var(--red-25);
+  border-radius: 0.75rem;
+  background: var(--red-05);
+}
+
+.vaultDangerTitle {
+  margin: 0;
+  font-weight: 600;
+  color: var(--red-100);
+}
+
+.vaultDangerDescription {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--dark-70);
+}
+
+.vaultKeyInput {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.vaultDeleteModal {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.iconSmall {
+  width: 1rem;
+  height: 1rem;
+}
+
+.iconMedium {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--primary-100);
+}
+
+.cardList {
+  overflow: hidden;
+}
+
+.listRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border-top: 1px solid var(--dark-15);
+}
+
+.listRow:first-child {
+  border-top: 0;
+}
+
+.listInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.itemName {
+  margin: 0;
+  font-weight: 500;
+  color: var(--dark-95);
+}
+
+.itemDescription {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--dark-60);
+}
+
+.soon {
+  font-size: 0.75rem;
+  color: var(--dark-60);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

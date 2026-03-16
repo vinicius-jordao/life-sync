@@ -1,0 +1,13 @@
+.loadingWrap {
+  min-height: 100vh;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loadingText {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--dark-60);
+}

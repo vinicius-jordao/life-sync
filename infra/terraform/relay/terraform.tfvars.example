@@ -1,0 +1,21 @@
+aws_region = "us-east-1"
+
+name_prefix      = "lifehub-relay"
+ec2_role_name    = "lifehub-relay-role"
+iam_policy_name  = "lifehub-relay-runtime"
+
+create_relay_queue = true
+relay_queue_name   = "lifehub-relay.fifo"
+create_dlq         = true
+dlq_queue_name     = "lifehub-relay-dlq.fifo"
+
+dynamodb_table_name = "lifehub-relay-state"
+dynamodb_pk_attr    = "pk"
+dynamodb_sk_attr    = "sk"
+dynamodb_ttl_attr   = "expiresAt"
+enable_pitr         = true
+
+tags = {
+  Environment = "prod"
+  App         = "unified-life-hub"
+}

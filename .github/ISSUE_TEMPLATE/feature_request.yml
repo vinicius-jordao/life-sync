@@ -1,0 +1,43 @@
+name: Feature request
+description: Propose an enhancement for LifeSync
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share the problem first, then the solution you want.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What user problem are you trying to solve?
+      placeholder: A clear and concrete problem statement.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      placeholder: Describe your proposed approach.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: Optional alternatives and trade-offs.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Core (Go)
+        - Desktop (Electron)
+        - Web UI (React)
+        - Module system
+        - Docs
+        - Other
+    validations:
+      required: true

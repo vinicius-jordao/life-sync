@@ -1,0 +1,55 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  border: 1px solid var(--dark-15);
+  border-radius: var(--control-radius);
+  background: var(--white-100);
+  padding: 0.2rem;
+  min-height: var(--tablist-height);
+  max-width: 100%;
+}
+
+.tab {
+  border: 1px solid transparent;
+  border-radius: calc(var(--control-radius) - 0.1rem);
+  background: transparent;
+  color: var(--dark-60);
+  font-weight: 600;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  height: calc(var(--tablist-height) - 0.4rem);
+  padding: 0 calc(var(--control-padding-x) - 0.05rem);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.tab:hover {
+  background: var(--dark-10);
+  color: var(--dark-95);
+}
+
+.tabActive {
+  background: var(--primary-15);
+  color: var(--primary-100);
+  border-color: var(--primary-30);
+}
+
+.tab:focus-visible {
+  outline: 2px solid var(--primary-25);
+  outline-offset: 1px;
+}
+
+.tab:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.sizeSm .tab {
+  font-size: 0.78rem;
+}
+
+.sizeMd .tab {
+  font-size: 0.8rem;
+}

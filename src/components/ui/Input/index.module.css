@@ -1,0 +1,134 @@
+.input {
+  display: inline-flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  height: var(--control-height);
+  padding: 0 var(--control-padding-x);
+  border: 1px solid var(--dark-20);
+  border-radius: var(--control-radius);
+  background: var(--white-100);
+  font-size: var(--control-font-size);
+  font-family: inherit;
+  color: var(--dark-95);
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.input::placeholder {
+  color: var(--dark-60);
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--primary-25);
+  outline-offset: 1px;
+}
+
+.input:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.inputError {
+  border-color: var(--red-100);
+}
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  width: 100%;
+}
+
+.label {
+  font-size: 0.785rem;
+  font-weight: 500;
+  color: var(--dark-95);
+}
+
+.inputShell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.icon {
+  position: absolute;
+  left: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+  color: var(--dark-60);
+  pointer-events: none;
+}
+
+.inputWithIcon {
+  padding-left: 2.25rem;
+}
+
+.inputWithToggle {
+  padding-right: 2.25rem;
+}
+
+.toggleButton {
+  position: absolute;
+  right: 0.75rem;
+  border: none;
+  background: transparent;
+  padding: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dark-60);
+  transition: color 0.2s ease;
+  cursor: pointer;
+}
+
+.toggleButton:hover {
+  color: var(--dark-95);
+}
+
+.toggleButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.toggleIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.helperText {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--dark-60);
+}
+
+.errorText {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--red-100);
+}
+
+.input::-webkit-file-upload-button {
+  border: 0;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--dark-95);
+  cursor: pointer;
+}
+
+.input::-moz-file-upload-button {
+  border: 0;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--dark-95);
+  cursor: pointer;
+}

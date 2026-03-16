@@ -1,0 +1,285 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #5c6cff;
+    --dark: #0f172a;
+    --white: #ffffff;
+    --red: #ef4444;
+    --green: #22c55e;
+    --blue: #0ea5e9;
+    --purple: #a855f7;
+    --orange: #f97316;
+    --yellow: #eab308;
+    --primary-05: color-mix(in srgb, var(--primary) 5%, transparent);
+    --primary-10: color-mix(in srgb, var(--primary) 10%, transparent);
+    --primary-15: color-mix(in srgb, var(--primary) 15%, transparent);
+    --primary-20: color-mix(in srgb, var(--primary) 20%, transparent);
+    --primary-25: color-mix(in srgb, var(--primary) 25%, transparent);
+    --primary-30: color-mix(in srgb, var(--primary) 30%, transparent);
+    --primary-35: color-mix(in srgb, var(--primary) 35%, transparent);
+    --primary-40: color-mix(in srgb, var(--primary) 40%, transparent);
+    --primary-45: color-mix(in srgb, var(--primary) 45%, transparent);
+    --primary-50: color-mix(in srgb, var(--primary) 50%, transparent);
+    --primary-55: color-mix(in srgb, var(--primary) 55%, transparent);
+    --primary-60: color-mix(in srgb, var(--primary) 60%, transparent);
+    --primary-65: color-mix(in srgb, var(--primary) 65%, transparent);
+    --primary-70: color-mix(in srgb, var(--primary) 70%, transparent);
+    --primary-75: color-mix(in srgb, var(--primary) 75%, transparent);
+    --primary-80: color-mix(in srgb, var(--primary) 80%, transparent);
+    --primary-85: color-mix(in srgb, var(--primary) 85%, transparent);
+    --primary-90: color-mix(in srgb, var(--primary) 90%, transparent);
+    --primary-95: color-mix(in srgb, var(--primary) 95%, transparent);
+    --primary-100: color-mix(in srgb, var(--primary) 100%, transparent);
+    --dark-05: color-mix(in srgb, var(--dark) 5%, transparent);
+    --dark-10: color-mix(in srgb, var(--dark) 10%, transparent);
+    --dark-15: color-mix(in srgb, var(--dark) 15%, transparent);
+    --dark-20: color-mix(in srgb, var(--dark) 20%, transparent);
+    --dark-25: color-mix(in srgb, var(--dark) 25%, transparent);
+    --dark-30: color-mix(in srgb, var(--dark) 30%, transparent);
+    --dark-35: color-mix(in srgb, var(--dark) 35%, transparent);
+    --dark-40: color-mix(in srgb, var(--dark) 40%, transparent);
+    --dark-45: color-mix(in srgb, var(--dark) 45%, transparent);
+    --dark-50: color-mix(in srgb, var(--dark) 50%, transparent);
+    --dark-55: color-mix(in srgb, var(--dark) 55%, transparent);
+    --dark-60: color-mix(in srgb, var(--dark) 60%, transparent);
+    --dark-65: color-mix(in srgb, var(--dark) 65%, transparent);
+    --dark-70: color-mix(in srgb, var(--dark) 70%, transparent);
+    --dark-75: color-mix(in srgb, var(--dark) 75%, transparent);
+    --dark-80: color-mix(in srgb, var(--dark) 80%, transparent);
+    --dark-85: color-mix(in srgb, var(--dark) 85%, transparent);
+    --dark-90: color-mix(in srgb, var(--dark) 90%, transparent);
+    --dark-95: color-mix(in srgb, var(--dark) 95%, transparent);
+    --dark-100: color-mix(in srgb, var(--dark) 100%, transparent);
+    --white-05: color-mix(in srgb, var(--white) 5%, transparent);
+    --white-10: color-mix(in srgb, var(--white) 10%, transparent);
+    --white-15: color-mix(in srgb, var(--white) 15%, transparent);
+    --white-20: color-mix(in srgb, var(--white) 20%, transparent);
+    --white-25: color-mix(in srgb, var(--white) 25%, transparent);
+    --white-30: color-mix(in srgb, var(--white) 30%, transparent);
+    --white-35: color-mix(in srgb, var(--white) 35%, transparent);
+    --white-40: color-mix(in srgb, var(--white) 40%, transparent);
+    --white-45: color-mix(in srgb, var(--white) 45%, transparent);
+    --white-50: color-mix(in srgb, var(--white) 50%, transparent);
+    --white-55: color-mix(in srgb, var(--white) 55%, transparent);
+    --white-60: color-mix(in srgb, var(--white) 60%, transparent);
+    --white-65: color-mix(in srgb, var(--white) 65%, transparent);
+    --white-70: color-mix(in srgb, var(--white) 70%, transparent);
+    --white-75: color-mix(in srgb, var(--white) 75%, transparent);
+    --white-80: color-mix(in srgb, var(--white) 80%, transparent);
+    --white-85: color-mix(in srgb, var(--white) 85%, transparent);
+    --white-90: color-mix(in srgb, var(--white) 90%, transparent);
+    --white-95: color-mix(in srgb, var(--white) 95%, transparent);
+    --white-100: color-mix(in srgb, var(--white) 100%, transparent);
+    --red-05: color-mix(in srgb, var(--red) 5%, transparent);
+    --red-10: color-mix(in srgb, var(--red) 10%, transparent);
+    --red-15: color-mix(in srgb, var(--red) 15%, transparent);
+    --red-20: color-mix(in srgb, var(--red) 20%, transparent);
+    --red-25: color-mix(in srgb, var(--red) 25%, transparent);
+    --red-30: color-mix(in srgb, var(--red) 30%, transparent);
+    --red-35: color-mix(in srgb, var(--red) 35%, transparent);
+    --red-40: color-mix(in srgb, var(--red) 40%, transparent);
+    --red-45: color-mix(in srgb, var(--red) 45%, transparent);
+    --red-50: color-mix(in srgb, var(--red) 50%, transparent);
+    --red-55: color-mix(in srgb, var(--red) 55%, transparent);
+    --red-60: color-mix(in srgb, var(--red) 60%, transparent);
+    --red-65: color-mix(in srgb, var(--red) 65%, transparent);
+    --red-70: color-mix(in srgb, var(--red) 70%, transparent);
+    --red-75: color-mix(in srgb, var(--red) 75%, transparent);
+    --red-80: color-mix(in srgb, var(--red) 80%, transparent);
+    --red-85: color-mix(in srgb, var(--red) 85%, transparent);
+    --red-90: color-mix(in srgb, var(--red) 90%, transparent);
+    --red-95: color-mix(in srgb, var(--red) 95%, transparent);
+    --red-100: color-mix(in srgb, var(--red) 100%, transparent);
+    --green-05: color-mix(in srgb, var(--green) 5%, transparent);
+    --green-10: color-mix(in srgb, var(--green) 10%, transparent);
+    --green-15: color-mix(in srgb, var(--green) 15%, transparent);
+    --green-20: color-mix(in srgb, var(--green) 20%, transparent);
+    --green-25: color-mix(in srgb, var(--green) 25%, transparent);
+    --green-30: color-mix(in srgb, var(--green) 30%, transparent);
+    --green-35: color-mix(in srgb, var(--green) 35%, transparent);
+    --green-40: color-mix(in srgb, var(--green) 40%, transparent);
+    --green-45: color-mix(in srgb, var(--green) 45%, transparent);
+    --green-50: color-mix(in srgb, var(--green) 50%, transparent);
+    --green-55: color-mix(in srgb, var(--green) 55%, transparent);
+    --green-60: color-mix(in srgb, var(--green) 60%, transparent);
+    --green-65: color-mix(in srgb, var(--green) 65%, transparent);
+    --green-70: color-mix(in srgb, var(--green) 70%, transparent);
+    --green-75: color-mix(in srgb, var(--green) 75%, transparent);
+    --green-80: color-mix(in srgb, var(--green) 80%, transparent);
+    --green-85: color-mix(in srgb, var(--green) 85%, transparent);
+    --green-90: color-mix(in srgb, var(--green) 90%, transparent);
+    --green-95: color-mix(in srgb, var(--green) 95%, transparent);
+    --green-100: color-mix(in srgb, var(--green) 100%, transparent);
+    --blue-05: color-mix(in srgb, var(--blue) 5%, transparent);
+    --blue-10: color-mix(in srgb, var(--blue) 10%, transparent);
+    --blue-15: color-mix(in srgb, var(--blue) 15%, transparent);
+    --blue-20: color-mix(in srgb, var(--blue) 20%, transparent);
+    --blue-25: color-mix(in srgb, var(--blue) 25%, transparent);
+    --blue-30: color-mix(in srgb, var(--blue) 30%, transparent);
+    --blue-35: color-mix(in srgb, var(--blue) 35%, transparent);
+    --blue-40: color-mix(in srgb, var(--blue) 40%, transparent);
+    --blue-45: color-mix(in srgb, var(--blue) 45%, transparent);
+    --blue-50: color-mix(in srgb, var(--blue) 50%, transparent);
+    --blue-55: color-mix(in srgb, var(--blue) 55%, transparent);
+    --blue-60: color-mix(in srgb, var(--blue) 60%, transparent);
+    --blue-65: color-mix(in srgb, var(--blue) 65%, transparent);
+    --blue-70: color-mix(in srgb, var(--blue) 70%, transparent);
+    --blue-75: color-mix(in srgb, var(--blue) 75%, transparent);
+    --blue-80: color-mix(in srgb, var(--blue) 80%, transparent);
+    --blue-85: color-mix(in srgb, var(--blue) 85%, transparent);
+    --blue-90: color-mix(in srgb, var(--blue) 90%, transparent);
+    --blue-95: color-mix(in srgb, var(--blue) 95%, transparent);
+    --blue-100: color-mix(in srgb, var(--blue) 100%, transparent);
+    --purple-05: color-mix(in srgb, var(--purple) 5%, transparent);
+    --purple-10: color-mix(in srgb, var(--purple) 10%, transparent);
+    --purple-15: color-mix(in srgb, var(--purple) 15%, transparent);
+    --purple-20: color-mix(in srgb, var(--purple) 20%, transparent);
+    --purple-25: color-mix(in srgb, var(--purple) 25%, transparent);
+    --purple-30: color-mix(in srgb, var(--purple) 30%, transparent);
+    --purple-35: color-mix(in srgb, var(--purple) 35%, transparent);
+    --purple-40: color-mix(in srgb, var(--purple) 40%, transparent);
+    --purple-45: color-mix(in srgb, var(--purple) 45%, transparent);
+    --purple-50: color-mix(in srgb, var(--purple) 50%, transparent);
+    --purple-55: color-mix(in srgb, var(--purple) 55%, transparent);
+    --purple-60: color-mix(in srgb, var(--purple) 60%, transparent);
+    --purple-65: color-mix(in srgb, var(--purple) 65%, transparent);
+    --purple-70: color-mix(in srgb, var(--purple) 70%, transparent);
+    --purple-75: color-mix(in srgb, var(--purple) 75%, transparent);
+    --purple-80: color-mix(in srgb, var(--purple) 80%, transparent);
+    --purple-85: color-mix(in srgb, var(--purple) 85%, transparent);
+    --purple-90: color-mix(in srgb, var(--purple) 90%, transparent);
+    --purple-95: color-mix(in srgb, var(--purple) 95%, transparent);
+    --purple-100: color-mix(in srgb, var(--purple) 100%, transparent);
+    --orange-05: color-mix(in srgb, var(--orange) 5%, transparent);
+    --orange-10: color-mix(in srgb, var(--orange) 10%, transparent);
+    --orange-15: color-mix(in srgb, var(--orange) 15%, transparent);
+    --orange-20: color-mix(in srgb, var(--orange) 20%, transparent);
+    --orange-25: color-mix(in srgb, var(--orange) 25%, transparent);
+    --orange-30: color-mix(in srgb, var(--orange) 30%, transparent);
+    --orange-35: color-mix(in srgb, var(--orange) 35%, transparent);
+    --orange-40: color-mix(in srgb, var(--orange) 40%, transparent);
+    --orange-45: color-mix(in srgb, var(--orange) 45%, transparent);
+    --orange-50: color-mix(in srgb, var(--orange) 50%, transparent);
+    --orange-55: color-mix(in srgb, var(--orange) 55%, transparent);
+    --orange-60: color-mix(in srgb, var(--orange) 60%, transparent);
+    --orange-65: color-mix(in srgb, var(--orange) 65%, transparent);
+    --orange-70: color-mix(in srgb, var(--orange) 70%, transparent);
+    --orange-75: color-mix(in srgb, var(--orange) 75%, transparent);
+    --orange-80: color-mix(in srgb, var(--orange) 80%, transparent);
+    --orange-85: color-mix(in srgb, var(--orange) 85%, transparent);
+    --orange-90: color-mix(in srgb, var(--orange) 90%, transparent);
+    --orange-95: color-mix(in srgb, var(--orange) 95%, transparent);
+    --orange-100: color-mix(in srgb, var(--orange) 100%, transparent);
+    --yellow-05: color-mix(in srgb, var(--yellow) 5%, transparent);
+    --yellow-10: color-mix(in srgb, var(--yellow) 10%, transparent);
+    --yellow-15: color-mix(in srgb, var(--yellow) 15%, transparent);
+    --yellow-20: color-mix(in srgb, var(--yellow) 20%, transparent);
+    --yellow-25: color-mix(in srgb, var(--yellow) 25%, transparent);
+    --yellow-30: color-mix(in srgb, var(--yellow) 30%, transparent);
+    --yellow-35: color-mix(in srgb, var(--yellow) 35%, transparent);
+    --yellow-40: color-mix(in srgb, var(--yellow) 40%, transparent);
+    --yellow-45: color-mix(in srgb, var(--yellow) 45%, transparent);
+    --yellow-50: color-mix(in srgb, var(--yellow) 50%, transparent);
+    --yellow-55: color-mix(in srgb, var(--yellow) 55%, transparent);
+    --yellow-60: color-mix(in srgb, var(--yellow) 60%, transparent);
+    --yellow-65: color-mix(in srgb, var(--yellow) 65%, transparent);
+    --yellow-70: color-mix(in srgb, var(--yellow) 70%, transparent);
+    --yellow-75: color-mix(in srgb, var(--yellow) 75%, transparent);
+    --yellow-80: color-mix(in srgb, var(--yellow) 80%, transparent);
+    --yellow-85: color-mix(in srgb, var(--yellow) 85%, transparent);
+    --yellow-90: color-mix(in srgb, var(--yellow) 90%, transparent);
+    --yellow-95: color-mix(in srgb, var(--yellow) 95%, transparent);
+    --yellow-100: color-mix(in srgb, var(--yellow) 100%, transparent);
+
+    --radius: 0.75rem;
+    --shadow-card: none;
+    --shadow-elevated: none;
+    --shadow-dropdown: 0 4px 16px var(--dark-20), 0 16px 42px var(--dark-25);
+    --control-height: 2.5rem;
+    --control-height-sm: 2.25rem;
+    --control-height-lg: 2.75rem;
+    --control-radius: 0.75rem;
+    --control-padding-x: 0.75rem;
+    --control-font-size: 0.8125rem;
+    --tablist-height: 2.5rem;
+    --app-page-max-width: 96rem;
+  }
+
+  .dark {
+    --dark: #ffffff;
+    --white: #0f172a;
+    --dark-05: color-mix(in srgb, var(--dark) 5%, transparent);
+    --dark-10: color-mix(in srgb, var(--dark) 10%, transparent);
+    --dark-15: color-mix(in srgb, var(--dark) 15%, transparent);
+    --dark-20: color-mix(in srgb, var(--dark) 20%, transparent);
+    --dark-25: color-mix(in srgb, var(--dark) 25%, transparent);
+    --dark-30: color-mix(in srgb, var(--dark) 30%, transparent);
+    --dark-35: color-mix(in srgb, var(--dark) 35%, transparent);
+    --dark-40: color-mix(in srgb, var(--dark) 40%, transparent);
+    --dark-45: color-mix(in srgb, var(--dark) 45%, transparent);
+    --dark-50: color-mix(in srgb, var(--dark) 50%, transparent);
+    --dark-55: color-mix(in srgb, var(--dark) 55%, transparent);
+    --dark-60: color-mix(in srgb, var(--dark) 60%, transparent);
+    --dark-65: color-mix(in srgb, var(--dark) 65%, transparent);
+    --dark-70: color-mix(in srgb, var(--dark) 70%, transparent);
+    --dark-75: color-mix(in srgb, var(--dark) 75%, transparent);
+    --dark-80: color-mix(in srgb, var(--dark) 80%, transparent);
+    --dark-85: color-mix(in srgb, var(--dark) 85%, transparent);
+    --dark-90: color-mix(in srgb, var(--dark) 90%, transparent);
+    --dark-95: color-mix(in srgb, var(--dark) 95%, transparent);
+    --dark-100: color-mix(in srgb, var(--dark) 100%, transparent);
+    --white-05: color-mix(in srgb, var(--white) 5%, transparent);
+    --white-10: color-mix(in srgb, var(--white) 10%, transparent);
+    --white-15: color-mix(in srgb, var(--white) 15%, transparent);
+    --white-20: color-mix(in srgb, var(--white) 20%, transparent);
+    --white-25: color-mix(in srgb, var(--white) 25%, transparent);
+    --white-30: color-mix(in srgb, var(--white) 30%, transparent);
+    --white-35: color-mix(in srgb, var(--white) 35%, transparent);
+    --white-40: color-mix(in srgb, var(--white) 40%, transparent);
+    --white-45: color-mix(in srgb, var(--white) 45%, transparent);
+    --white-50: color-mix(in srgb, var(--white) 50%, transparent);
+    --white-55: color-mix(in srgb, var(--white) 55%, transparent);
+    --white-60: color-mix(in srgb, var(--white) 60%, transparent);
+    --white-65: color-mix(in srgb, var(--white) 65%, transparent);
+    --white-70: color-mix(in srgb, var(--white) 70%, transparent);
+    --white-75: color-mix(in srgb, var(--white) 75%, transparent);
+    --white-80: color-mix(in srgb, var(--white) 80%, transparent);
+    --white-85: color-mix(in srgb, var(--white) 85%, transparent);
+    --white-90: color-mix(in srgb, var(--white) 90%, transparent);
+    --white-95: color-mix(in srgb, var(--white) 95%, transparent);
+    --white-100: color-mix(in srgb, var(--white) 100%, transparent);
+  }
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--dark-15);
+  }
+
+  body {
+    margin: 0;
+    background: var(--white-100);
+    color: var(--dark-95);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--primary-100);
+  }
+
+  .gradient-accent {
+    background: var(--blue-100);
+  }
+
+}

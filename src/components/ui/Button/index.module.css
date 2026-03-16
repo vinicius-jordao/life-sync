@@ -1,0 +1,141 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  font-weight: 600;
+  border-radius: var(--control-radius);
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    transform 80ms ease;
+}
+
+.button:disabled {
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--primary-35);
+  outline-offset: 1px;
+}
+
+.button :global(svg) {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.variantDefault {
+  background: var(--primary-100);
+  color: var(--white-100);
+}
+
+.variantDefault:hover {
+  background: var(--primary-90);
+}
+
+.variantDestructive {
+  background: var(--red-100);
+  color: var(--white-100);
+}
+
+.variantDestructive:hover {
+  background: var(--red-90);
+}
+
+.variantOutline {
+  border-color: var(--dark-15);
+  background: var(--white-100);
+  color: var(--dark-95);
+}
+
+.variantOutline:hover {
+  background: var(--dark-05);
+}
+
+.variantSecondary {
+  background: var(--blue-10);
+  color: var(--dark-95);
+}
+
+.variantSecondary:hover {
+  background: var(--blue-10);
+}
+
+.variantGhost {
+  background: transparent;
+  color: var(--dark-95);
+}
+
+.variantGhost:hover {
+  background: var(--dark-10);
+}
+
+.variantLink {
+  border: 0;
+  background: transparent;
+  color: var(--primary-100);
+  text-underline-offset: 0.2rem;
+}
+
+.variantLink:hover {
+  text-decoration: underline;
+  opacity: 0.88;
+}
+
+.sizeDefault {
+  height: var(--control-height);
+  padding: 0 var(--control-padding-x);
+  font-size: var(--control-font-size);
+}
+
+.sizeSm {
+  height: var(--control-height-sm);
+  padding: 0 calc(var(--control-padding-x) - 0.125rem);
+  font-size: 0.8rem;
+}
+
+.sizeLg {
+  height: var(--control-height-lg);
+  padding: 0 calc(var(--control-padding-x) + 0.25rem);
+  font-size: 0.9rem;
+}
+
+.sizeIcon {
+  width: var(--control-height);
+  height: var(--control-height);
+  padding: 0;
+  gap: 0;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.sizeSm .icon {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.sizeLg .icon {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.icon :global(svg) {
+  width: 100%;
+  height: 100%;
+}

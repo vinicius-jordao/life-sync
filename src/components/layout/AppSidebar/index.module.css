@@ -1,0 +1,152 @@
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem 1rem;
+}
+
+.logoMark {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  border-radius: 0.5rem;
+  background: var(--primary-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoLetter {
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--white-100);
+}
+
+.logoText {
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--dark-95);
+  letter-spacing: -0.02em;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.375rem;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.link:hover {
+  background: var(--blue-10);
+}
+
+.linkActive {
+  background: var(--blue-15);
+  color: var(--dark-90);
+  font-weight: 500;
+}
+
+.linkIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.modulesGroupLabelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+}
+
+.modulesEditToggle {
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 1px solid var(--dark-20);
+  border-radius: 0.3rem;
+  background: transparent;
+  color: var(--dark-60);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.modulesEditToggle:hover {
+  background: var(--blue-10);
+  color: var(--dark-90);
+}
+
+.modulesEditToggleActive {
+  background: var(--blue-15);
+  color: var(--dark-90);
+  border-color: var(--primary-25);
+}
+
+.moduleRow {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.moduleRowDropBefore::before,
+.moduleRowDropAfter::after {
+  content: "";
+  position: absolute;
+  left: 0.1rem;
+  right: 0.1rem;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--primary-40);
+  pointer-events: none;
+}
+
+.moduleRowDropBefore::before {
+  top: -2px;
+}
+
+.moduleRowDropAfter::after {
+  bottom: -2px;
+}
+
+.moduleRowDragging {
+  opacity: 0.55;
+}
+
+.moduleLinkButton {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.dragHandleButton {
+  width: 1.15rem;
+  height: 100%;
+  border: 1px solid var(--dark-20);
+  border-radius: 0.3rem;
+  background: transparent;
+  color: var(--dark-60);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.dragHandleButtonActive {
+  cursor: grab;
+}
+
+.dragHandleButton:hover:not(:disabled) {
+  background: var(--blue-10);
+  color: var(--dark-90);
+  border-color: var(--dark-20);
+}
+
+.dragHandleButton:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

@@ -1,0 +1,621 @@
+.page {
+  width: min(100%, var(--app-page-max-width));
+  margin: 0 auto;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  animation: fadeIn 220ms ease-out;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 1.75rem;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.headerMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.title {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--dark-95);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--dark-60);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: minmax(12rem, 14rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sidebar {
+  position: sticky;
+  top: 1rem;
+}
+
+.sidebarInner {
+  border: 1px solid var(--dark-15);
+  border-radius: 0.85rem;
+  background: var(--white-100);
+  padding: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.sidebarShortcut {
+  height: 2.1rem;
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 0.6rem;
+  background: transparent;
+  color: var(--dark-95);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  justify-content: flex-start;
+  font-size: 0.82rem;
+  padding: 0 0.6rem;
+  cursor: pointer;
+}
+
+.sidebarShortcut:hover {
+  background: var(--dark-10);
+}
+
+.sidebarShortcutActive {
+  background: var(--primary-10);
+  color: var(--primary-100);
+  border-color: var(--primary-30);
+}
+
+.sidebarSection {
+  border-top: 1px solid var(--dark-15);
+  padding-top: 0.55rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebarSection:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.sidebarSectionTitle {
+  margin: 0;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--dark-60);
+}
+
+.sidebarMuted {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--dark-60);
+}
+
+.moduleDropdown {
+  width: 100%;
+}
+
+.folderTree {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.folderNode {
+  display: block;
+}
+
+.folderRow {
+  border-radius: 0.55rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem;
+  min-height: 2rem;
+  padding-right: 0.15rem;
+}
+
+.folderRow:hover {
+  background: var(--dark-05);
+}
+
+.folderRowSelected {
+  background: var(--primary-10);
+}
+
+.folderRowDropTarget {
+  background: var(--primary-15);
+  outline: 1px solid var(--primary-45);
+  outline-offset: -1px;
+}
+
+.folderButton {
+  height: 2rem;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  justify-content: flex-start;
+  padding: 0 0.3rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  color: var(--dark-95);
+}
+
+.folderIcon {
+  width: 0.85rem;
+  height: 0.85rem;
+  color: var(--dark-60);
+}
+
+.folderLabel {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.82rem;
+}
+
+.folderActions {
+  width: auto;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 120ms ease;
+}
+
+.folderRow:hover .folderActions,
+.folderRowSelected .folderActions {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.content {
+  min-width: 0;
+  border: 1px solid var(--dark-15);
+  border-radius: 0.9rem;
+  background: var(--white-100);
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filtersGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+@media (min-width: 1024px) {
+  .filtersGrid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .searchWrap {
+    grid-column: span 6;
+  }
+
+  .filterDropdown {
+    grid-column: span 3;
+  }
+}
+
+.searchWrap {
+  position: relative;
+  min-width: 0;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0.9rem;
+  height: 0.9rem;
+  color: var(--dark-60);
+}
+
+.searchInput {
+  width: 100%;
+  height: var(--control-height);
+  border: 1px solid var(--dark-20);
+  border-radius: var(--control-radius);
+  background: var(--white-100);
+  color: var(--dark-95);
+  padding: 0 var(--control-padding-x) 0 2rem;
+  font-size: var(--control-font-size);
+}
+
+.searchInput:focus-visible {
+  outline: 2px solid var(--primary-25);
+  outline-offset: 1px;
+}
+
+.filterDropdown {
+  width: 100%;
+  min-width: 0;
+}
+
+.toolbarActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.viewToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.limitHint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--dark-60);
+}
+
+.errorText {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--red-100);
+}
+
+.rootFoldersSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.rootFoldersTitle {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--dark-60);
+}
+
+.rootFoldersGrid {
+  gap: 0.55rem;
+}
+
+.rootFolderCard {
+  border: 1px solid var(--dark-15);
+  border-radius: 0.7rem;
+  background: var(--white-100);
+  padding: 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.rootFolderCardDropTarget {
+  border-color: var(--primary-55);
+  background: var(--primary-10);
+  outline: 1px solid var(--primary-30);
+  outline-offset: -1px;
+}
+
+.rootFolderButton {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.42rem;
+  cursor: pointer;
+  text-align: left;
+  color: var(--dark-95);
+}
+
+.rootFolderIconWrap {
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 0.45rem;
+  background: var(--dark-10);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rootFolderIcon {
+  width: 0.9rem;
+  height: 0.9rem;
+  color: var(--dark-60);
+}
+
+.rootFolderName {
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rootFolderActions {
+  width: auto;
+  display: inline-flex;
+}
+
+.infoText {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--dark-60);
+}
+
+.emptyState {
+  border: 1px dashed var(--dark-15);
+  border-radius: 0.85rem;
+  min-height: 9rem;
+  padding: 1.6rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.emptyIcon {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  color: var(--dark-60);
+  opacity: 0.75;
+}
+
+.emptyTitle {
+  margin: 0;
+  font-weight: 600;
+}
+
+.emptySubtitle {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--dark-60);
+}
+
+.filesGrid {
+  gap: 0.65rem;
+}
+
+.fileCard {
+  border: 1px solid var(--dark-15);
+  border-radius: 0.75rem;
+  padding: 0.7rem;
+  background: var(--white-100);
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.fileCardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.fileCardIconWrap {
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 0.5rem;
+  background: var(--dark-10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fileCardIcon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--dark-60);
+}
+
+.fileCardName {
+  margin: 0;
+  font-weight: 600;
+  color: var(--dark-95);
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileCardMeta {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--dark-60);
+}
+
+.tagsWrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.tagChip {
+  display: inline-flex;
+  align-items: center;
+  height: 1.3rem;
+  border-radius: 999px;
+  padding: 0 0.45rem;
+  background: var(--primary-10);
+  color: var(--primary-100);
+  font-size: 0.72rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--dark-15);
+  padding: 0.55rem 0.45rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--dark-60);
+}
+
+.actionsColumn {
+  width: 3rem;
+}
+
+.actionsCell {
+  text-align: right;
+}
+
+.fileNameCell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.tagsInline {
+  color: var(--dark-60);
+}
+
+.actionMenu,
+.cardActionMenu {
+  width: auto;
+  display: inline-flex;
+}
+
+.actionButton {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  justify-content: center;
+}
+
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.fieldStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.33rem;
+}
+
+.fieldLabel {
+  font-size: 0.8rem;
+  color: var(--dark-60);
+}
+
+.fileInput {
+  width: 100%;
+  height: var(--control-height);
+  border: 1px solid var(--dark-20);
+  border-radius: var(--control-radius);
+  background: var(--white-100);
+  color: var(--dark-95);
+  padding: 0.4rem;
+}
+
+.switchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.25rem 0;
+}
+
+.switchLabel {
+  font-size: 0.86rem;
+  color: var(--dark-95);
+}
+
+.modalActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.55rem;
+}
+
+.confirmContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.confirmText {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--dark-95);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

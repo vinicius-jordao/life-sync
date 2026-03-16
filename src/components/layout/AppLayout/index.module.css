@@ -1,0 +1,17 @@
+.shell {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  overflow: auto;
+}

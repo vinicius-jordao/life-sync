@@ -1,0 +1,256 @@
+.root {
+  position: relative;
+  display: inline-flex;
+  width: 100%;
+  min-width: 0;
+}
+
+.button {
+  width: 100%;
+  min-width: 0;
+  height: var(--control-height);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: var(--control-radius);
+  border: 1px solid var(--dark-20);
+  background: var(--white-100);
+  color: var(--dark-95);
+  padding: 0 var(--control-padding-x);
+  font-size: var(--control-font-size);
+  line-height: 1.25rem;
+  text-align: left;
+}
+
+.button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--primary-10);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.buttonLabel {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.buttonNoCaret .buttonLabel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.placeholder {
+  color: var(--dark-60);
+}
+
+.inputWrapper {
+  gap: 0.5rem;
+}
+
+.inputWrapper[data-disabled="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--dark-60);
+}
+
+.caretButton {
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  cursor: pointer;
+}
+
+.caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dark-60);
+}
+
+.menu {
+  position: fixed;
+  z-index: 70;
+  min-width: 14rem;
+  max-width: 20rem;
+  max-height: 18rem;
+  overflow-y: auto;
+  border-radius: 0.75rem;
+  border: 1px solid var(--dark-15);
+  background: var(--white-100);
+  color: var(--dark-95);
+  box-shadow: var(--shadow-dropdown);
+  padding: 0.5rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-2px) scale(0.985);
+  transition: 140ms ease;
+}
+
+.menuInPlace {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 0.5rem);
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+}
+
+.menuInPlace[data-placement="top"] {
+  top: auto;
+  bottom: calc(100% + 0.5rem);
+}
+
+.menuOpen {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.search {
+  padding: 0.1rem 0.1rem 0.45rem;
+}
+
+.searchInput {
+  width: 100%;
+  border-radius: 0.45rem;
+  border: 1px solid var(--dark-20);
+  background: var(--white-100);
+  color: var(--dark-95);
+  font-size: 0.75rem;
+  padding: 0.45rem 0.55rem;
+}
+
+.searchInput:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--primary-10);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.groupSectionItem {
+  list-style: none;
+}
+
+.groupSection {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.groupHeading {
+  padding: 0.2rem 0.45rem 0.1rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dark-60);
+  font-weight: 700;
+}
+
+.groupOptionList {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0 0.2rem 0.15rem;
+}
+
+.groupOptionList .option {
+  padding-left: 0.7rem;
+}
+
+.option {
+  width: 100%;
+  border: none;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: var(--dark-95);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  text-align: left;
+  font-size: 0.78rem;
+  padding: 0.43rem 0.52rem;
+  cursor: pointer;
+}
+
+.option:hover:not(.optionSelected) {
+  background: var(--dark-10);
+}
+
+.option:focus-visible,
+.optionActive {
+  outline: none;
+  background: var(--dark-10);
+}
+
+.option:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.optionSelected {
+  background: var(--primary-10);
+}
+
+.optionCreate {
+  color: var(--primary-100);
+  background: var(--primary-05);
+}
+
+.optionCreate:hover {
+  background: var(--primary-15);
+}
+
+.optionLabel {
+  flex: 1;
+}
+
+.createInlineLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-100);
+}
+
+.empty {
+  padding: 0.45rem 0.55rem;
+  font-size: 0.75rem;
+  color: var(--dark-60);
+}

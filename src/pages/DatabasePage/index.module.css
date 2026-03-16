@@ -1,0 +1,235 @@
+.page {
+  width: min(100%, var(--app-page-max-width));
+  margin: 0 auto;
+  padding: 1.5rem;
+  animation: fadeIn 220ms ease-out;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 2rem;
+  }
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.headerMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.pageTitle {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: inherit;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark-95);
+}
+
+.pageTitleIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--primary-100);
+}
+
+.pageSubtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--dark-60);
+}
+
+.refreshButton {
+  gap: 0.5rem;
+}
+
+.iconSmall {
+  width: 1rem;
+  height: 1rem;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+.card,
+.cardStack {
+  border: 1px solid var(--dark-15);
+  border-radius: 0.75rem;
+  background: var(--white-100);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cardStack {
+  gap: 0.5rem;
+}
+
+.errorCard {
+  border: 1px solid var(--red-30);
+  border-radius: 0.75rem;
+  background: var(--red-10);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.errorText {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--red-100);
+}
+
+.errorCode {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--red-80);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  word-break: break-all;
+}
+
+.errorHint {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--dark-60);
+}
+
+.summaryGrid {
+  gap: 0.75rem;
+}
+
+.sectionLabel {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--dark-95);
+}
+
+.metaText {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--dark-60);
+}
+
+.valueText {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--dark-95);
+}
+
+.cardHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--dark-95);
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.tableHeadRow {
+  text-align: left;
+  border-bottom: 1px solid var(--dark-15);
+}
+
+.cellY {
+  padding: 0.5rem 0;
+}
+
+.emptyCell {
+  padding: 0.75rem 0;
+  color: var(--dark-60);
+}
+
+.tableRow {
+  border-bottom: 1px solid var(--dark-15);
+}
+
+.tableRow:last-child {
+  border-bottom: 0;
+}
+
+.kindCell {
+  padding: 0.5rem 0;
+  font-size: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.tablesStack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.indexesBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.indexesWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.indexPill {
+  border: 1px solid var(--dark-15);
+  border-radius: 999px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  color: var(--dark-95);
+}
+
+.loadingText {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--dark-60);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
