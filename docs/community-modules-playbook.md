@@ -93,11 +93,8 @@ Cada modulo deve declarar:
 export type ModuleCapability =
   | "core.records.read"
   | "core.records.write"
-  | "core.files.read"
-  | "core.files.write"
   | "sync.participate"
-  | "desktop.macos"
-  | "desktop.aws";
+  | "offline.local";
 
 export type LifeSyncModuleManifest = {
   id: string;
@@ -150,8 +147,8 @@ export const moduleRegistry: LifeSyncModuleDefinition[] = [
     load: () => import("@/modules/finances"),
   },
   {
-    manifest: awsManifest,
-    load: () => import("@/modules/aws"),
+    manifest: remindersManifest,
+    load: () => import("@/modules/reminders"),
   },
 ];
 ```
@@ -189,7 +186,7 @@ src/
         services.ts
         schema.ts
         migrations.ts
-      aws/
+      reminders/
         manifest.ts
         index.tsx
         routes.tsx
@@ -239,8 +236,8 @@ Se a comunidade for participar, o app precisa de padrao de armazenamento por mod
 
 Todo modulo declara os `dataKinds` que possui. Exemplos:
 - `finances.transaction.v1`
-- `files.folder.v1`
-- `aws.account.v1`
+- `notes.state.v1`
+- `reminders.kanban.v1`
 - `community.habit-tracker.habit.v1`
 
 ### Convencao recomendada
@@ -251,7 +248,7 @@ Todo modulo declara os `dataKinds` que possui. Exemplos:
 
 Exemplos:
 - `finances.transaction.v1`
-- `macos.content-rule.v1`
+- `notes.state.v1`
 - `community.bookshelf.book.v1`
 
 ### Beneficios
@@ -360,9 +357,8 @@ Escolher um modulo pequeno e autocontido. Exemplo:
 - `meal-planner-lite`
 
 Evitar como primeiro exemplo:
-- AWS
-- Files
-- macOS integrations
+- modulo muito amplo
+- fluxos com bridge nativa no primeiro PR
 - qualquer modulo que exija bridge nativa ou superficie de seguranca maior
 
 ### O exemplo deve mostrar
@@ -382,11 +378,8 @@ Se a comunidade vai contribuir, a release precisa deixar claro o que cada modulo
 
 - `core.records.read`
 - `core.records.write`
-- `core.files.read`
-- `core.files.write`
 - `sync.participate`
-- `desktop.macos`
-- `desktop.aws`
+- `offline.local`
 - `ui.settings.entry`
 
 ### Regras
@@ -394,7 +387,7 @@ Se a comunidade vai contribuir, a release precisa deixar claro o que cada modulo
 - modulo so declara capabilities que realmente usa;
 - capabilities sensiveis exigem revisao mais rigorosa;
 - modulo comunitario nao recebe acesso nativo por default;
-- qualquer bridge Electron ou macOS deve ser isolada e revisada pelo mantenedor.
+- qualquer bridge Electron deve ser isolada e revisada pelo mantenedor.
 
 ### UI futura desejada
 

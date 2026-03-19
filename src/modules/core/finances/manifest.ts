@@ -11,7 +11,7 @@ export const financesManifest = defineModuleManifest({
   route: "/finances",
   icon: IconCurrencyDollar,
   accentColor: "var(--green-100)",
-  capabilities: ["core.records.read", "core.records.write", "core.files.read", "core.files.write", "sync.participate", "offline.local"],
+  capabilities: ["core.records.read", "core.records.write", "sync.participate", "offline.local"],
   dataKinds: ["finances.planner.v1", "finances.attachments.v1"],
   defaultEnabled: false,
   minAppVersion: "0.1.0",

@@ -1,9 +1,7 @@
 import { useState } from "react";
 import {
-  IconChartBar,
   IconDatabase,
   IconGripVertical,
-  IconLayoutDashboard,
   IconPencil,
   IconSettings,
 } from "@tabler/icons-react";
@@ -105,37 +103,12 @@ export function AppSidebar() {
               <SidebarMenuItem>
                 <SidebarMenuButton asChild>
                   <NavLink
-                    to="/"
-                    end
-                    className={styles.link}
-                    activeClassName={styles.linkActive}
-                  >
-                    <IconLayoutDashboard className={styles.linkIcon} />
-                    {!collapsed && <span>Dashboard</span>}
-                  </NavLink>
-                </SidebarMenuButton>
-              </SidebarMenuItem>
-              <SidebarMenuItem>
-                <SidebarMenuButton asChild>
-                  <NavLink
                     to="/database"
                     className={styles.link}
                     activeClassName={styles.linkActive}
                   >
                     <IconDatabase className={styles.linkIcon} />
                     {!collapsed && <span>Database</span>}
-                  </NavLink>
-                </SidebarMenuButton>
-              </SidebarMenuItem>
-              <SidebarMenuItem>
-                <SidebarMenuButton asChild>
-                  <NavLink
-                    to="/usage"
-                    className={styles.link}
-                    activeClassName={styles.linkActive}
-                  >
-                    <IconChartBar className={styles.linkIcon} />
-                    {!collapsed && <span>Usage</span>}
                   </NavLink>
                 </SidebarMenuButton>
               </SidebarMenuItem>

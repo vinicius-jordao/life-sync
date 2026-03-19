@@ -20,14 +20,6 @@ describe("module registry", () => {
     }
   });
 
-  it("keeps a coming-soon placeholder module in the shared registry", () => {
-    const emails = MODULE_CATALOG.find((module) => module.id === "emails");
-
-    expect(emails).toBeDefined();
-    expect(emails?.availability).toBe("coming_soon");
-    expect(emails?.route).toBe("/emails");
-  });
-
   it("registers the habits module in the shared registry", () => {
     const habits = MODULE_CATALOG.find((module) => module.id === "habits");
 

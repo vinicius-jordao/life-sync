@@ -7,11 +7,7 @@ export type LifeSyncModuleAvailability = "available" | "coming_soon";
 export type LifeSyncModuleCapability =
   | "core.records.read"
   | "core.records.write"
-  | "core.files.read"
-  | "core.files.write"
   | "sync.participate"
-  | "desktop.aws"
-  | "desktop.macos"
   | "offline.local";
 
 export type LifeSyncModuleManifest = {
